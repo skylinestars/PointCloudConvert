@@ -1,0 +1,3 @@
+ADD_SUBDIRECTORY (PointCloudConvert)
+ADD_SUBDIRECTORY (ThirdParty/LASzip)
+ADD_SUBDIRECTORY (ThirdParty/LASlib)
